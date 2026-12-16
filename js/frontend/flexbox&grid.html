@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .main-container{
+            border:1px solid black;
+            /* height: 50vh; */
+            gap: 15px;
+            display: flex;
+            /* grid-template-columns: repeat(3,1fr); */
+
+            /* flex-direction: column; */
+        }
+
+        .btn{
+            border: 1px solid black;
+            text-align: center;
+            background-color: skyblue;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 10px;
+        }
+
+
+
+        @media (max-width:600px;){
+            .main-container{
+                display: grid;
+                grid-template-columns: repeat(2,1fr);
+                flex-direction: column;
+            }
+        }
+
+        .btn{
+            background-color: lightcoral;
+        }
+    </style>
+</head>
+<body>
+  <div class="main-container">
+
+   <div class="btn">button1</div>
+   <div class="btn">button2</div>
+   <div class="btn">button3</div>
+   <div class="btn">button4</div>
+   <div class="btn">button5</div>
+   <div class="btn">button6</div>
+   <div class="btn">button7</div>
+   <div class="btn">button8</div>
+   <div class="btn">button9</div>
+   <div class="btn">button10</div>
+   
+
+  </div>  
+</body>
+</html>

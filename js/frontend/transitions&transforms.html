@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            border:1px solid black;
+            height:75px;
+            width:75px;
+            background-color: lightblue;
+            transition: all 1s;
+            margin: 100px;
+            border-radius: 50%;
+            animation: move 0.5s infinite ease-in-out;
+        }
+
+        /* .box:hover{
+            background-color: lightcoral;
+            border: 2px solid black;
+            color: white;
+            cursor: pointer;
+            transform:rotate(0deg) scale(1) translatex(100px);
+        } */
+
+
+        @keyframes move{
+            from{
+                transform: rotate(O);
+            }to{
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        uplode profile
+
+    </div>
+</body>
+</html>

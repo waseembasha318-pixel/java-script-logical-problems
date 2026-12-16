@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1 id="heading">session storage</h1>
+
+
+    <input type="text" id="user-name" placeholder="Enter the name">
+    <h1 id="userName"></h1>
+    <button onclick="storeData()">show user name</button>
+
+
+    <script>
+        
+        function showData(){
+           let sessionData= sessionStorage.getItem("user-name")
+
+            document.getElementById("userName").innerText=sessionData
+
+        }
+
+
+        function storeData(){
+            let data=document.getElementById("user-name").value
+
+            
+            sessionStorage.setItem("user-name",data)
+
+            showData()
+        }
+    </script>
+</body>
+</html>

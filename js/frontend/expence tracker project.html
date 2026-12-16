@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .main-container{
+            /* border: 1px solid black; */
+            height: 80vh;
+            
+        }
+
+        .header{
+            /* border: 1px solid black; */
+            height: 50px;
+            background-color: lightgreen;
+            padding: PX;
+            text-align: center;
+           
+        }
+
+
+        .inputs-container{
+            /* border: 1px solid black; */
+            height: 50px;
+            margin: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px black;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            padding: 40px;
+            background-color: lightgreen;
+            
+            
+            
+           
+          
+        }
+
+        .input-group{
+            height: 20px;
+        }
+        #select-tr{
+            width: 180px;
+            height: 35px;
+        }
+
+        .cards{
+            /* border: 1px solid black; */
+            height: 150px;
+            margin: 20px;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            justify-content: space-between;
+            gap: 10px;
+
+        }
+
+        .card{
+            padding: 20px;
+            background-color: lightgreen;
+
+        }
+
+       .tr-table-container{
+        /* border: 1px solid black; */
+        height: fit-content;
+        margin: 20px;
+        padding: 20px;
+       }
+
+       .table{
+        width: 100%;
+        padding: 5px;
+
+       }
+
+       .addbtn{
+        border:none;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: lightblue;
+        transition: all 0.5s;
+
+        
+       }
+
+
+       .addbtn:hover{
+           background-color:rgb(94, 94, 250);
+       }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="header">
+            <h1>EXPENSE TRAKER</h1>
+
+        </div>
+
+
+        <div class="inputs-container">
+           <div class="input-group">
+  
+                 <input type="date" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1" id="date-input">
+           </div>
+           <div class="input-group">
+  
+                 <input type="text" class="form-control" placeholder="enter the amount" aria-label="Username" aria-describedby="basic-addon1" id="amount-input">
+           </div>
+           
+           
+           <div class="input-group" id="tr">
+               
+                 <select id="select-tr" name="" id="">
+                    <option value="">select transaction type</option>
+                    <option class="tr-type" value="income">income</option>
+                    <option class="tr-type" value="expense">expense</option>
+                 </select>
+           </div>
+
+
+             <div class="btn-container">
+                <button onclick="addRow()" class="addbtn"> 
+                    <h4>+</h4>
+                </button>
+             </div>
+
+
+
+        </div>
+
+
+        <div class="cards">
+             <div class="card" style="width: 320px;">
+                    <div class="card-body">
+                        <h4 class="card-title">Total income</h4>
+                        
+                         <h3 class="card-text" id="ti"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-currency-rupee" viewBox="0 0 16 16">
+                           <path d="M4 3.06h2.726c1.22 0 2.12.575 2.325 1.724H4v1.051h5.051C8.855 7.001 8 7.558 6.788 7.558H4v1.317L8.437 14h2.11L6.095 8.884h.855c2.316-.018 3.465-1.476 3.688-3.049H12V4.784h-1.345c-.08-.778-.357-1.335-.793-1.732H12V2H4z"/>
+                             </svg>0</h3>
+                        
+                    </div>
+             </div>
+             <div class="card" style="width: 320px;">
+                    <div class="card-body">
+                        <h4 class="card-title">Total Expense</h4>
+                       
+                         <h3 class="card-text" id="te"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-currency-rupee" viewBox="0 0 16 16">
+                          <path d="M4 3.06h2.726c1.22 0 2.12.575 2.325 1.724H4v1.051h5.051C8.855 7.001 8 7.558 6.788 7.558H4v1.317L8.437 14h2.11L6.095 8.884h.855c2.316-.018 3.465-1.476 3.688-3.049H12V4.784h-1.345c-.08-.778-.357-1.335-.793-1.732H12V2H4z"/>
+                           </svg>0</h3>
+                        
+                    </div>
+             </div>
+             <div class="card" style="width: 320px;">
+                         <h4 class="card-title">Total balance</h4>
+                      
+                         <h3 class="card-text" id="tb"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-currency-rupee" viewBox="0 0 16 16">
+                            <path d="M4 3.06h2.726c1.22 0 2.12.575 2.325 1.724H4v1.051h5.051C8.855 7.001 8 7.558 6.788 7.558H4v1.317L8.437 14h2.11L6.095 8.884h.855c2.316-.018 3.465-1.476 3.688-3.049H12V4.784h-1.345c-.08-.778-.357-1.335-.793-1.732H12V2H4z"/>
+                          </svg>0</h3>
+                        
+                    </div>
+             </div>
+        </div>
+
+
+        <div class="tr-table-container">
+
+        
+            <table id="tr-table" border="2" width="100%" padding="5px">
+           
+                <thead>
+                    <tr>
+                        <th>date</th> 
+                        <th>AMOUNT</th> 
+                        <th>TRANSACTION TIME</th> 
+                        <TH>ACTION</TH>
+                        
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>30-12-2026</tr>
+                    <tr></tr>
+                </tbody>
+            
+            </table>
+        </div>
+    
+       
+    </div>
+
+
+
+    <script>
+
+       let transactionTable= document.getElementById("tr-table").value
+       
+
+       function addRow(){
+        
+       let dateInput=document.getElementById("date-input").value
+
+       let amountInput=document.getElementById("amount-input").value
+       
+       let transactionType=document.getElementsByClassName("tr-type")
+
+
+       console.log(dateInput, amountInput, transactionType[0].value)
+
+
+        let Row=document.createElement("tr")
+
+        let dateCell=document.createElement("td")
+        dateCell.innerText=dateInput
+
+
+        let amountCell=document.createElement("td")
+        amountCell.innerText=amountInput
+        
+        
+        let trCell=document.createElement("td")
+        trCell.innerText=transactionType
+
+
+        let actionCell=document.createElement("td")
+ 
+        let deleteBtn= document.createElement("button")
+        deleteBtn.innerText="delete"
+        actionCell.appendChild(deleteBtn)
+
+
+
+        Row.appendChild(dateCell)
+        Row.appendChild(amountCell)
+        Row.appendChild(trCell)
+        Row.appendChild(actionCell)
+
+
+
+
+        transactionTable .appendChild(Row)
+
+
+
+     }
+    </script>
+</body>
+</html>

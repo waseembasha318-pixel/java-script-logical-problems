@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>promises in javascript</h1>
+
+
+     <ul id="usersList">
+     
+         
+    </ul>
+
+
+
+
+    <script>
+       // let promise= new promise((resolve,reject)=> {
+        //    let success=false
+
+          //  if(success){
+            //    resolve("data recived")
+
+        
+            //}else{
+              //  reject("error occured")
+            //}
+        //})
+
+
+        //promise
+        //.then(result=> console.log(result))
+        //.catch(error=> console.log(error))
+
+
+                     //fetching an api using promises//
+
+
+
+         // let response= fetch("https://dummyjson.com/users")
+       
+
+         //console.log(response)
+
+         // response
+
+         //       .then(result=>result.json())   //returns another promise
+         //       .then(data=>console.log(data))
+         //       .catch(error=>console.log(error))
+
+
+                    //async, await, fetch//
+
+
+         //console.log("start")
+
+
+         let data=[]
+
+         let usersList=document.getElementById("usersList")
+
+         async function getData(){
+             let response=await fetch("https://dummyjson.com/users")
+
+         //console.log(response)
+
+
+          response=await response.json()
+
+            console.log(response.users)
+
+            data=response.users
+
+            let firstName=data[0].firstName
+
+            console.log(firstName)
+            
+           li= document.createElement("li")
+
+            li.innerText=firstName
+
+            usersList.appendchild(li)
+
+
+            
+         }
+
+         getData()
+
+
+         // console.log("end")
+
+
+
+         let nums=[10,20,30,40,50,60,]
+
+
+
+          //console.log(nums)
+
+
+         // for(i=0,i;i<nums.length;i++){
+          //  console.log(nums[i])
+         // }
+
+
+        // nums.forEach((num)=>{
+         // console.log(num)
+        // })
+
+
+
+
+
+
+       
+
+        
+
+
+    </script>
+</body>
+</html>

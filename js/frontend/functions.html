@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>functions</h1> 
+
+
+   <script>
+         
+         //function in js -> a block of code executed when we call it
+
+        //a function without parameter
+
+         function display(){
+            console.log("hello from display functions")
+         }
+
+         display()
+
+
+
+         // a function with parameter
+
+
+         function fun2(n){
+
+            for(let i=0;i<n;i++){
+                console.log(i)
+            }
+         }
+
+         //fun2(5)
+
+
+         // A function with return type
+
+
+         function fun3(){
+            let a=10
+            let b=20
+
+
+            return a+b
+         }
+
+
+         //let result= fun3()
+
+         //console.log(result)
+
+
+        //A function with parameters and return type
+
+
+
+        function fun4(a,b){
+            let c= a+b
+
+            return c
+        }
+
+
+         //let result = fun4(40,55)
+
+         //console.log(result)
+
+
+           num=3
+
+          function evenOrodd(num,num2){
+             if(num%2==0){
+            console.log(num+ num2+"is even")
+           }else{
+            console.log(num + num2+"is odd")
+           }
+          }
+
+
+         // evenOrodd(30,45)
+          //evenOrodd(3,56)
+         // evenOrodd(9,78)
+         // evenOrodd(8,87)
+
+
+
+
+           function evenOrodd(num,){
+             if(num%2==0){
+            console.log(num+ "is even")
+           }else{
+            console.log(num + "is odd")
+           }
+          }
+
+
+         // evenOrodd(30)
+          //evenOrodd(3)
+          //evenOrodd(9)
+          //evenOrodd(8)
+
+
+          //function expression
+
+          //function funName(){
+
+          //}
+
+
+
+          const fun=function(){
+            console.log("hello from function expression")
+          }
+
+
+         // fun()
+
+
+
+         //Arrow functions
+
+
+         //function show(){  // normal function
+
+         //}
+
+         //const display = function(){  // finction expression
+
+          // }
+          
+              //example1
+
+          //let add= (a,b) => {
+           //  return a+b
+         // }
+
+          //console.log (add(20,40))
+
+
+               //exampe2
+
+
+          //let add = (a,b) =>    a+b
+              
+          // console.log (add(20,40))
+
+           let val=50  // global
+
+          function global(){
+            console.log(val)
+          }
+
+          global()
+
+
+
+
+          //function local(){
+           // let temp=100  // local variable
+
+
+           // console.log(temp)
+
+         // }
+
+
+          local()
+
+
+
+          
+
+          
+
+   </script>
+</body>
+</html>

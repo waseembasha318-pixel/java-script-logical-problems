@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Dom manupulatipon</h1>
+     <h2 class="head" id="head1">hello! learning java script Dom</h2>
+
+
+     <button onclick="changeText()">click to change</button>
+
+
+     <p class="message">hello</p>
+     <p class="message">welcom</p>
+     <p class="message">java script</p>
+
+
+     <button onclick="accesspara()">click to change para element</button>
+
+
+     <h4>teks academy</h4>
+     
+
+     <button onclick="head4()">click to change h4 element</button>
+
+    <script>
+      function changeText(){
+         let head1=document.getElementById("head1")
+
+
+
+       console.log(head1)
+
+
+       head1.innerText="hello waseem"
+
+       head1.style.backgroundColor="green"
+      }
+
+
+
+      function accesspara(){
+       let paras= document.getElementsByClassName("message")
+
+
+       // console.log(paras)
+
+       // console.log(paras[2])
+
+        paras[2].innerText="waseem"
+
+        paras[1].style.color="blue"
+      }
+
+
+     // let nums=[10,20,30,40,50]
+
+
+      //console.log(nums[3])
+
+
+
+
+
+      function head4(){
+        let head4=document.getElementsByTagName("h4")
+
+
+        console.log(head4)
+      }
+
+      function usingQuary(){
+       let q= document.querySelectorAll(".message")
+
+       console.log(q)
+
+       
+
+
+
+      }
+
+
+    </script>
+</body>
+</html>
