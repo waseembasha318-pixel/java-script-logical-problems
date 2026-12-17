@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Shopping Card</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+    <!-- Product Card -->
+    <div class="bg-white w-80 rounded-2xl shadow-lg p-5">
+
+        <!-- Mobile Image -->
+        <div class="bg-gray-100 rounded-xl p-4 flex justify-center">
+            <img
+                src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400"
+                alt="Smartphone"
+                class="h-52 object-contain"
+            >
+        </div>
+
+        <!-- Product Details -->
+        <div class="mt-4">
+
+            <p class="text-sm text-green-600 font-semibold">
+                Special Offer
+            </p>
+
+            <h2 class="text-xl font-bold text-gray-800 mt-1">
+                Samsung Galaxy S24
+            </h2>
+
+            <p class="text-gray-500 text-sm mt-2">
+                8GB RAM | 256GB Storage | 5G
+            </p>
+
+            <!-- Price -->
+            <div class="flex items-center gap-3 mt-4">
+
+                <span class="text-2xl font-bold text-gray-900">
+                    ₹49,999
+                </span>
+
+                <span class="text-gray-400 line-through">
+                    ₹59,999
+                </span>
+
+                <span class="text-green-600 font-bold text-sm">
+                    17% OFF
+                </span>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex flex-col gap-3 mt-5">
+
+                <button class="bg-yellow-400 hover:bg-yellow-500 text-black font-semibold py-3 rounded-lg transition">
+                    Add to Cart
+                </button>
+
+                <button class="bg-orange-500 hover:bg-orange-600 text-white font-semibold py-3 rounded-lg transition">
+                    Buy Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+    
+
+
+</body>
+</html>

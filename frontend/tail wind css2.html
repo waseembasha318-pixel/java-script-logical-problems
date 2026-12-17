@@ -1,0 +1,81 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+
+        .card {
+            border: 1px solid black;
+            width: 280px;
+            background-color: gray;
+            border-radius: 8px;
+            padding: 5px;
+        }
+
+        .mob-img {
+            width: 250px;
+            height: 200px;
+            border-radius: 7px;
+            display: block;
+            margin: auto;
+        }
+
+        .prod-info {
+            border: 1px solid black;
+            margin: 8px;
+            padding: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 class="text-3xl m-5 font-bold">
+        Learning Tailwind CSS
+    </h1>
+
+    <div class="card border w-50 bg-gray-300 rounded">
+
+        <img src="https://vsprod.vijaysales.com/media/catalog/product/i/p/iphone_17_mist_blue_pdp_image_position_1__en-in_1.jpg?optimize=medium&fit=bounds&height=500&width=500"
+             class="mob-img rounded"
+             alt="iPhone 17">
+
+        <div class="prod-info border m-2 p-2">
+
+            <h2 class="text-xl font-bold">
+                Apple iPhone 17
+            </h2>
+
+            <br>
+
+            <span>Price:</span><br>
+
+            <span class="font-bold text-lg">
+                RS.82,900
+            </span>
+
+            <br><br>
+
+            <button class="border w-full rounded bg-green-600 text-white p-2">
+                Buy Now
+            </button>
+
+            <br><br>
+
+            <button class="border w-full rounded bg-yellow-500 p-2">
+                Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+```
